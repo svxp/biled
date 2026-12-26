@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#05081a">
+<title>biled.cn | Bi-LED Projector Lens &amp; Module Manufacturer</title>
+<meta name="description" content="biled.cn is a China-based manufacturer of Bi-LED projector lenses, matrix light modules, dual direct-shot headlight units and fog lamp projectors. OEM & ODM for distributors and retrofit brands worldwide.">
+<meta name="keywords" content="Bi-LED projector, bi-led lens, bi-led projector lens, matrix led module, fog light projector, led headlight module, bi-led manufacturer China">
+<link rel="icon" href="assets/img/Zmbkbgc8yo6kJwxtxbzc9i22nCs.png">
+<style>
+  :root{
+    --bg:#05081a;
+    --bg2:#080f26;
+    --panel:rgba(255,255,255,.045);
+    --panel2:rgba(255,255,255,.07);
+    --line:rgba(126,170,255,.14);
+    --line2:rgba(126,170,255,.26);
+    --txt:#e9eefc;
+    --muted:#93a3c4;
+    --dim:#6b7b9c;
+    --accent:#2ea8ff;
+    --accent2:#6f5cff;
+    --gold:#ffc542;
+    --radius:18px;
+    --max:1240px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--txt);
+    font-family:Inter,'Noto Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased; line-height:1.6; overflow-x:hidden;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+    background:
+      radial-gradient(900px 600px at 78% -6%, rgba(46,168,255,.20), transparent 60%),
+      radial-gradient(800px 500px at 8% 12%, rgba(111,92,255,.16), transparent 62%),
+      radial-gradient(700px 500px at 50% 108%, rgba(46,168,255,.10), transparent 65%);
+  }
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 26px;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;font-size:11.5px;letter-spacing:.19em;
+    text-transform:uppercase;color:#8fc6ff;font-weight:600;
+  }
+  .eyebrow::before{content:"";width:22px;height:1px;background:linear-gradient(90deg,var(--accent),transparent)}
+  h1,h2,h3,h4{line-height:1.15;letter-spacing:-.02em;font-weight:800}
+  .muted{color:var(--muted)}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);background:rgba(5,8,26,.62);border-bottom:1px solid transparent;transition:.3s}
+  header.scrolled{background:rgba(5,8,26,.9);border-bottom-color:var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo{display:flex;align-items:center;gap:11px}
+  .logo .mark{width:38px;height:38px;border-radius:50%;background:none;border:0;display:grid;place-items:center;flex:none}
+  .logo .mark img{width:100%;height:100%;object-fit:contain}
+  .logo .name{font-weight:800;letter-spacing:.06em;font-size:19px}
+  .logo .name i{font-style:normal;letter-spacing:.06em}
+  .logo .name .nm-bi,.logo .name .nm-cn{color:var(--accent)}
+  .logo .name .nm-led{color:#fff}
+  .logo .sub{display:block;font-size:9.5px;letter-spacing:.32em;color:var(--dim);font-weight:600;margin-top:-3px}
+  .brandlogo{height:clamp(34px,5vw,50px);width:auto;display:block}
+  .logo .bl-light{display:none}
+  .logosub{display:none}
+  .menu{display:flex;gap:30px;align-items:center}
+  .menu a{font-size:13.5px;font-weight:500;color:#c6d2ea;position:relative;padding:4px 0;transition:.2s}
+  .menu a:hover,.menu a.active{color:#fff}
+  .menu a.active::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:2px}
+  .nav-right{display:flex;align-items:center;gap:16px}
+  .theme-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--txt);font-size:16px;cursor:pointer;flex:none}
+  .theme-btn:hover{border-color:var(--line2)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:12px 22px;border-radius:999px;font-size:13.5px;font-weight:600;
+    border:1px solid var(--line2);cursor:pointer;transition:.25s;white-space:nowrap;background:transparent;color:var(--txt);
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn.primary{background:linear-gradient(120deg,var(--accent),#1f7fe0);border-color:transparent;color:#04121f;box-shadow:0 12px 30px -14px rgba(46,168,255,.8)}
+  .btn.primary:hover{box-shadow:0 16px 34px -12px rgba(46,168,255,.9)}
+  .btn.ghost:hover{background:rgba(255,255,255,.06);border-color:var(--accent)}
+  header .btn.primary{padding:9px 18px;font-size:13px}
+  header .btn.ghost{padding:9px 16px;font-size:12.5px}
+  .burger{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:transparent;color:#fff;font-size:18px}
+
+  /* ---------- hero ---------- */
+  .hero{padding:78px 0 40px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .hero h1{font-size:clamp(34px,4.6vw,60px);margin:20px 0 20px}
+  .hero h1 em{font-style:normal;background:linear-gradient(100deg,#7fd0ff,#2ea8ff 40%,#8f7bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:16.5px;color:#a9b8d4;max-width:560px}
+  .hero-cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+  .hero-facts{display:flex;gap:30px;margin-top:44px;flex-wrap:wrap}
+  .hero-facts div b{display:block;font-size:24px;letter-spacing:-.02em;font-weight:800}
+  .hero-facts div span{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
+  .hero-visual{position:relative;display:grid;place-items:center;min-height:420px}
+  .hero-visual .halo{position:absolute;inset:8% 6%;background:radial-gradient(circle at 50% 50%,rgba(46,168,255,.35),rgba(111,92,255,.12) 45%,transparent 70%);filter:blur(18px)}
+  .hero-visual img{position:relative;width:100%;border-radius:24px;filter:drop-shadow(0 40px 60px rgba(0,0,0,.55))}
+  .chip{
+    position:absolute;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;
+    background:rgba(10,18,42,.78);border:1px solid var(--line2);font-size:12px;font-weight:600;
+    backdrop-filter:blur(8px);box-shadow:0 12px 30px -18px #000;
+  }
+  .chip i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+  .chip.c1{top:6%;right:2%}
+  .chip.c2{bottom:12%;left:-2%}
+  .chip.c3{bottom:2%;right:6%}
+
+  /* ---------- marquee ---------- */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:54px;padding:15px 0;overflow:hidden;background:rgba(255,255,255,.02)}
+  .strip-track{display:flex;gap:52px;white-space:nowrap;animation:slide 32s linear infinite;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#7f90b3}
+  .strip-track span{display:flex;align-items:center;gap:52px}
+  .strip-track span::after{content:"◆";color:var(--accent);font-size:8px}
+  @keyframes slide{to{transform:translateX(-50%)}}
+
+  /* ---------- sections ---------- */
+  section{padding:86px 0;position:relative}
+  .sec-head{max-width:720px;margin-bottom:46px}
+  .sec-head h2{font-size:clamp(26px,3.2vw,40px);margin:16px 0 14px}
+  .sec-head p{color:var(--muted);font-size:15.5px}
+  .center{margin-left:auto;margin-right:auto;text-align:center}
+  .center .eyebrow{justify-content:center}
+  .center .eyebrow::before{display:none}
+
+  /* categories */
+  .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .cat{
+    position:relative;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    background:linear-gradient(180deg,rgba(18,30,64,.7),rgba(8,14,32,.9));transition:.35s;
+    display:flex;flex-direction:column;
+  }
+  .cat:hover{transform:translateY(-4px);border-color:var(--line2);box-shadow:0 26px 50px -30px rgba(46,168,255,.55)}
+  .cat .ph{aspect-ratio:1/.86;display:grid;place-items:center;padding:14px;overflow:hidden}
+  .cat .ph img{width:100%;height:100%;object-fit:contain;transition:.5s}
+  .cat .ph img.cutout{background:#f7f9fc;border-radius:12px;padding:8px;box-sizing:border-box}
+  .cat:hover .ph img{transform:scale(1.06)}
+  .cat .tx{padding:16px 18px 20px;border-top:1px solid rgba(126,170,255,.09)}
+  .cat h3{font-size:15px;margin-bottom:6px}
+  .cat p{font-size:12.5px;color:var(--dim);line-height:1.5}
+  .cat .go{position:absolute;top:14px;right:14px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;font-size:12px;color:#9fc4ff;background:rgba(6,12,28,.6);opacity:0;transform:translateX(-6px);transition:.3s}
+  .cat:hover .go{opacity:1;transform:none}
+
+  /* product cards */
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+  .filters button{
+    padding:9px 17px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#a9b8d4;
+    font-size:12.5px;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .filters button:hover{border-color:var(--line2);color:#fff}
+  .filters button.on{background:linear-gradient(120deg,var(--accent),#1f7fe0);color:#04121f;border-color:transparent}
+  .prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .prod{
+    border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(16,27,58,.72),rgba(6,11,26,.92));
+    overflow:hidden;cursor:pointer;transition:.3s;position:relative;
+  }
+  .prod:hover{border-color:var(--line2);transform:translateY(-3px);box-shadow:0 24px 44px -28px rgba(46,168,255,.6)}
+  .prod .ph{aspect-ratio:1/.8;display:grid;place-items:center;padding:12px}
+  .prod .ph img{width:100%;height:100%;object-fit:contain;transition:.45s}
+  .ph img.cutout{background:#f7f9fc;border-radius:12px;padding:8px;box-sizing:border-box}
+  .prod:hover .ph img{transform:scale(1.05)}
+  .prod .tx{padding:13px 15px 16px;border-top:1px solid rgba(126,170,255,.09)}
+  .prod .tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#6f9bd6;font-weight:700}
+  .prod h4{font-size:14.5px;margin-top:5px;font-weight:700}
+  .prod .meta{font-size:11.5px;color:var(--dim);margin-top:3px}
+
+  /* technology */
+  .tech{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+  .tech-visual{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:rgba(8,14,32,.7)}
+  .tech-visual img{width:100%;display:block}
+  .tech-visual .cap{position:absolute;left:14px;bottom:14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#9fc4ff;background:rgba(5,9,26,.7);padding:6px 11px;border-radius:8px;border:1px solid var(--line)}
+  .feat{display:grid;gap:22px;margin-top:34px}
+  .feat .row{display:grid;grid-template-columns:42px 1fr;gap:16px}
+  .feat .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(46,168,255,.1);border:1px solid rgba(46,168,255,.28);color:#7fd0ff}
+  .feat h4{font-size:15px;margin-bottom:5px}
+  .feat p{font-size:13.5px;color:var(--muted)}
+
+  /* spec table */
+  .spec-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  table.spec{width:100%;border-collapse:collapse;font-size:13.5px}
+  table.spec th,table.spec td{padding:12px 14px;text-align:left;border-bottom:1px solid rgba(126,170,255,.11);vertical-align:top}
+  table.spec th{color:#8fa5c9;font-weight:600;width:42%}
+  table.spec td{color:#dbe5f7}
+  .note{font-size:12px;color:var(--dim);margin-top:14px;line-height:1.7}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+  .step{border:1px solid var(--line);border-radius:14px;padding:20px 18px;background:rgba(255,255,255,.03);position:relative;transition:.3s}
+  .step:hover{background:rgba(46,168,255,.07);border-color:var(--line2)}
+  .step .n{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--accent)}
+  .step h4{font-size:14px;margin:10px 0 7px}
+  .step p{font-size:12.5px;color:var(--dim);line-height:1.55}
+
+  /* stats band */
+  .band{border:1px solid var(--line);border-radius:22px;padding:34px;background:linear-gradient(120deg,rgba(46,168,255,.09),rgba(111,92,255,.08));display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .band div b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(120deg,#9ad8ff,#2ea8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .band div span{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:#8796b7}
+  .fgal{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:56px}
+  .fcard{position:relative;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#0a1226;transition:border-color .3s,transform .3s}
+  .fcard:hover{border-color:var(--line2);transform:translateY(-3px)}
+  .fcard .im{aspect-ratio:3/4;overflow:hidden;background:#070d1e}
+  .fcard .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+  .fcard:hover .im img{transform:scale(1.04)}
+  .fcard figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 16px 15px;background:linear-gradient(to top,rgba(4,8,22,.94),rgba(4,8,22,.62) 52%,rgba(4,8,22,0))}
+  .fcard figcaption b{display:block;font-size:14px;font-weight:700;color:#fff;margin-bottom:3px}
+  .fcard figcaption span{font-size:11.5px;line-height:1.5;color:#a8b8d4}
+
+  /* faq */
+  .faq{display:grid;gap:10px;max-width:900px}
+  .q{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);overflow:hidden}
+  .q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 20px;background:none;border:0;color:var(--txt);font-size:14.5px;font-weight:600;text-align:left;cursor:pointer;font-family:inherit}
+  .q .a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:13.5px}
+  .q .a p{padding:0 20px 18px}
+  .q.open .a{max-height:340px}
+  .q.open button i{transform:rotate(45deg)}
+  .q button i{width:22px;height:22px;display:grid;place-items:center;border-radius:6px;border:1px solid var(--line2);color:var(--accent);font-style:normal;font-size:14px;transition:.3s;flex:none}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start}
+  .cinfo div{margin-bottom:24px}
+  .cinfo h4{font-size:11.5px;letter-spacing:.17em;text-transform:uppercase;color:#7f90b3;margin-bottom:7px;font-weight:700}
+  .cinfo p{font-size:15px;color:#dbe5f7}
+  .cinfo a{color:var(--accent)}
+  form{display:grid;gap:14px;border:1px solid var(--line);border-radius:20px;padding:26px;background:rgba(255,255,255,.025)}
+  .f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#7f90b3;display:block;margin-bottom:6px;font-weight:600}
+  input,select,textarea{
+    width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(126,170,255,.18);
+    background:rgba(5,9,26,.7);color:var(--txt);font-size:14px;font-family:inherit;transition:.2s;
+  }
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(46,168,255,.14)}
+  textarea{min-height:120px;resize:vertical}
+  .hint{font-size:11.5px;color:var(--dim)}
+
+  /* footer */
+  footer{border-top:1px solid var(--line);padding:52px 0 30px;margin-top:40px;background:rgba(4,7,20,.6)}
+  .fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+  .fgrid h5{font-size:11.5px;letter-spacing:.17em;text-transform:uppercase;color:#7f90b3;margin-bottom:14px}
+  .fgrid a,.fgrid p{display:block;font-size:13px;color:#a9b8d4;margin-bottom:9px}
+  .fgrid a:hover{color:var(--accent)}
+  .fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:38px;padding-top:20px;border-top:1px solid rgba(126,170,255,.1);font-size:12px;color:var(--dim)}
+
+  /* modal */
+  .modal{position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:24px;background:rgba(3,6,18,.82);backdrop-filter:blur(6px)}
+  .modal.on{display:grid}
+  .modal-box{width:min(880px,100%);max-height:88vh;overflow:auto;border-radius:20px;border:1px solid var(--line2);background:linear-gradient(160deg,#0b1430,#070c1e);display:grid;grid-template-columns:1fr 1fr}
+  .modal-box .mp{display:grid;place-items:center;padding:26px;background:radial-gradient(circle at 50% 40%,rgba(46,168,255,.14),transparent 65%);border-right:1px solid var(--line)}
+  .modal-box .mp img{width:100%;max-height:340px;object-fit:contain}
+  .modal-box .mt{padding:30px 28px}
+  .modal-box h3{font-size:22px;margin:8px 0 6px}
+  .modal-box .specs{margin:16px 0 22px;display:grid;gap:9px}
+  .modal-box .specs div{display:flex;justify-content:space-between;gap:14px;font-size:12.5px;padding-bottom:8px;border-bottom:1px dotted rgba(126,170,255,.16)}
+  .modal-box .specs span:first-child{color:var(--dim)}
+  .close{position:absolute;top:18px;right:20px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);background:rgba(8,14,32,.9);color:#fff;cursor:pointer;font-size:16px}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+  .rv.in{opacity:1;transform:none}
+  .view{display:none}
+  .view.on{display:block}
+
+  /* ================= Responsive / HTML5 multi-device ================= */
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .nav-backdrop{display:none;position:fixed;left:0;right:0;top:70px;bottom:0;background:rgba(3,6,18,.62);backdrop-filter:blur(3px);z-index:55}
+  .nav-backdrop.on{display:block}
+  .mobile-cta{display:none}
+  table.spec{width:100%}
+
+  @media (max-width:1180px){
+    :root{--max:1040px}
+    .menu{gap:20px}
+    .menu a{font-size:12.5px}
+    .hero-grid{gap:26px}
+  }
+  @media (max-width:1080px){
+    section{padding:70px 0}
+    .hero{padding:48px 0 20px}
+    .hero-grid{grid-template-columns:1fr;gap:24px}
+    .hero-visual{order:-1;min-height:0;margin-bottom:8px}
+    .hero-visual img{max-height:340px;width:auto;max-width:100%;margin:0 auto;object-fit:contain}
+    .hero p.lead{max-width:none}
+    .tech,.spec-wrap,.contact-grid{grid-template-columns:1fr;gap:32px}
+    .tech > div{order:initial!important}
+    .cat-grid{grid-template-columns:repeat(3,1fr)}
+    .prod-grid{grid-template-columns:repeat(3,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .band{grid-template-columns:repeat(2,1fr);gap:24px}
+    .fgal{grid-template-columns:repeat(3,1fr)}
+    .fcard figcaption{padding:14px 13px 12px}
+    .fcard figcaption b{font-size:13px}
+    .fcard figcaption span{font-size:11px}
+    .fcard:nth-child(4),.fcard:nth-child(5){grid-column:span 1}
+    .fgrid{grid-template-columns:1fr 1fr;gap:26px}
+    .sec-head{margin-bottom:34px}
+    .menu{display:none}
+    .burger{display:grid;place-items:center}
+    .menu.open{display:flex;position:fixed;top:70px;left:0;right:0;flex-direction:column;gap:0;
+      background:#080f26;border-bottom:1px solid var(--line);padding:10px 26px 22px;z-index:56;
+      box-shadow:0 26px 44px -22px #000;animation:drop .25s ease both}
+    .menu.open a{width:100%;padding:15px 2px;border-bottom:1px solid rgba(126,170,255,.09);font-size:15px}
+    .nav-right .btn.ghost{display:none}
+    @keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+    .cat-grid[style],.steps[style],.band[style]{grid-template-columns:repeat(2,1fr)!important}
+  }
+  @media (max-width:860px){
+    .cat-grid,.prod-grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:1fr;gap:10px}
+    .modal{align-items:flex-end;padding:0}
+    .modal-box{grid-template-columns:1fr;width:100%;max-height:92dvh;border-radius:22px 22px 0 0}
+    .modal-box .mp{border-right:none;border-bottom:1px solid var(--line);padding:18px}
+    .modal-box .mp img{max-height:210px}
+    .modal-box .mt{padding:22px 20px calc(26px + env(safe-area-inset-bottom))}
+    .close{top:12px;right:12px;z-index:2}
+    .f2{grid-template-columns:1fr}
+    .fgrid{grid-template-columns:1fr}
+    header .logo .sub{display:none}
+    .brandlogo{height:30px}
+    /* tables become stacked cards */
+    table.spec th,table.spec td{display:block;width:auto;padding:0;border:none}
+    table.spec tr{display:block;padding:11px 0;border-bottom:1px solid rgba(126,170,255,.12)}
+    table.spec tr:first-child{padding-top:0}
+    table.spec th{color:#7f90b3;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+    table.spec td{margin-top:3px;font-size:14px;line-height:1.5}
+  }
+  @media (max-width:760px){
+    .wrap{padding:0 18px}
+    .band{grid-template-columns:1fr 1fr!important}
+    .cat-grid[style],.steps[style]{grid-template-columns:1fr!important}
+    .mobile-cta{display:flex}
+    body{padding-bottom:64px}
+    .hero-facts{gap:22px;margin-top:30px}
+    .tech-visual .cap{font-size:10px;left:10px;bottom:10px}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 16px}
+    section{padding:48px 0}
+    .hero{padding:30px 0 10px}
+    .hero h1{font-size:30px;letter-spacing:-.01em}
+    .hero p.lead{font-size:15px}
+    .hero-facts div b{font-size:20px}
+    .hero-facts div span{font-size:10px;letter-spacing:.1em}
+    .hero-cta{gap:10px}
+    .hero-cta .btn{flex:1 1 100%}
+    .chip{font-size:10.5px;padding:7px 10px}
+    .chip.c1{top:2%;right:0}
+    .chip.c2{left:0;bottom:14%}
+    .chip.c3{display:none}
+    .sec-head h2{font-size:24px}
+    .sec-head p{font-size:14px}
+    .prod-grid{grid-template-columns:1fr 1fr;gap:10px}
+    .prod .ph{aspect-ratio:1/.88;padding:8px}
+    .prod .tx{padding:10px 11px 13px}
+    .prod h4{font-size:13px}
+    .prod .meta{font-size:10.5px}
+    .prod .tag{font-size:9px}
+    .cat-grid{gap:10px}
+    .cat .tx{padding:12px 12px 15px}
+    .cat h3{font-size:13px}
+    .cat p{font-size:11px;line-height:1.45}
+    .filters{gap:7px}
+    .filters button{padding:8px 12px;font-size:11.5px}
+    .btn{padding:11px 16px;font-size:13px}
+    .modal-box h3{font-size:19px}
+    .step{padding:16px 15px}
+    .band{padding:22px 18px!important;gap:16px}
+    .band div b{font-size:22px}
+    .band div span{font-size:10px}
+    .fbot{flex-direction:column;gap:8px}
+    .q button{padding:15px 16px;font-size:13.5px}
+    form{padding:18px}
+  }
+  /* touch devices: no hover lift, always visible affordance */
+  .fbot,.fgrid a,.fgrid p,table.spec td,.cinfo p{overflow-wrap:anywhere}
+  @media (hover:none){
+    .cat:hover,.prod:hover{transform:none;box-shadow:none}
+    .cat .go{opacity:1;transform:none}
+    .btn:hover{transform:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+    .rv{opacity:1!important;transform:none!important}
+  }
+
+  @media (prefers-color-scheme: light){
+    :root:not(.theme-dark){--bg:#f4f7fc; --bg2:#eaf0f8;
+      --panel:rgba(16,42,80,.04); --panel2:rgba(16,42,80,.07);
+      --line:rgba(16,45,82,.12); --line2:rgba(16,45,82,.24);
+      --txt:#0b1224; --muted:#55637f; --dim:#7b89a3;
+      --accent:#1767c4;}
+    :root:not(.theme-dark) body{background:#f4f7fc;color:var(--txt)}
+    :root:not(.theme-dark) body::before{background:
+        radial-gradient(900px 600px at 78% -6%, rgba(46,168,255,.20), transparent 60%),
+        radial-gradient(800px 500px at 8% 12%, rgba(111,92,255,.10), transparent 62%),
+        radial-gradient(700px 500px at 50% 108%, rgba(46,168,255,.10), transparent 65%);}
+    :root:not(.theme-dark) .logo .name .nm-led{color:#0b1224}
+    :root:not(.theme-dark) .logo .sub{color:#8896ae}
+    :root:not(.theme-dark) .logo .bl-dark{display:none}
+    :root:not(.theme-dark) .logo .bl-light{display:block}
+    :root:not(.theme-dark) .fcard{background:#eaf1fa;border-color:#dbe6f5}
+    :root:not(.theme-dark) .fcard .im{background:#e3ecf8}
+    :root:not(.theme-dark) header{background:rgba(248,251,255,.82)}
+    :root:not(.theme-dark) header.scrolled{background:rgba(248,251,255,.95);border-bottom-color:var(--line)}
+    :root:not(.theme-dark) .menu a{color:#3c4a66}
+    :root:not(.theme-dark) .menu a:hover,.menu a.active{color:#0b1224}
+    :root:not(.theme-dark) .menu.open{background:#fff;border-bottom-color:var(--line)}
+    :root:not(.theme-dark) .nav-backdrop{background:rgba(12,20,38,.32)}
+    :root:not(.theme-dark) .burger{color:#0b1224;border-color:rgba(16,45,82,.16)}
+    :root:not(.theme-dark) .btn{color:#1a2740;border-color:rgba(16,45,82,.18);background:#fff}
+    :root:not(.theme-dark) .btn.ghost:hover{background:#eef3fa;border-color:var(--accent)}
+    :root:not(.theme-dark) .btn.primary{color:#fff;background:linear-gradient(120deg,#2ea8ff,#1f7fe0)}
+    :root:not(.theme-dark) .hero h1 em{background:linear-gradient(100deg,#2ea8ff,#1767c4 45%,#6f5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    :root:not(.theme-dark) .hero p.lead{color:#4b5877}
+    :root:not(.theme-dark) .hero-facts div span{color:#7b89a3}
+    :root:not(.theme-dark) .hero-visual .halo{background:radial-gradient(circle at 50% 50%,rgba(46,168,255,.22),rgba(111,92,255,.08) 45%,transparent 70%)}
+    :root:not(.theme-dark) .chip{background:rgba(255,255,255,.92);border-color:rgba(16,45,82,.14);color:#1a2740;box-shadow:0 12px 26px -18px rgba(12,32,64,.55)}
+    :root:not(.theme-dark) .strip{background:#fff;border-color:var(--line)}
+    :root:not(.theme-dark) .strip-track{color:#5a6a86}
+    :root:not(.theme-dark) .eyebrow{color:#1767c4}
+    :root:not(.theme-dark) .eyebrow::before{background:linear-gradient(90deg,var(--accent),transparent)}
+    :root:not(.theme-dark) .cat,.prod{background:#fff;border-color:var(--line);box-shadow:0 12px 26px -24px rgba(12,32,64,.75)}
+    :root:not(.theme-dark) .cat .tx,.prod .tx{border-top-color:rgba(16,45,82,.08)}
+    :root:not(.theme-dark) .cat p,.prod .meta{color:#6b7a95}
+    :root:not(.theme-dark) .prod .tag{color:#1767c4}
+    :root:not(.theme-dark) .cat .go{background:#fff;color:#1767c4;border-color:rgba(16,45,82,.16)}
+    :root:not(.theme-dark) .ph{background:radial-gradient(circle at 50% 45%,#0a1a3c,#061024);border-radius:14px;margin:10px 10px 0}
+    :root:not(.theme-dark) .cat .ph{margin:0;border-radius:0;background:transparent}
+    :root:not(.theme-dark) .filters button{background:#fff;color:#4b5877;border-color:var(--line)}
+    :root:not(.theme-dark) .filters button.on{color:#fff;border-color:transparent}
+    :root:not(.theme-dark) .tech-visual{background:#fff;border-color:var(--line)}
+    :root:not(.theme-dark) .tech-visual .cap{background:rgba(255,255,255,.92);color:#1767c4;border-color:var(--line)}
+    :root:not(.theme-dark) .feat .ic{background:rgba(23,103,196,.08);border-color:rgba(23,103,196,.22);color:#1767c4}
+    :root:not(.theme-dark) .feat p,.step p,.q .a,.cinfo h4{color:#5a6883}
+    :root:not(.theme-dark) table.spec th{color:#5a6883;border-bottom-color:rgba(16,45,82,.10)}
+    :root:not(.theme-dark) table.spec td{color:#1a2740;border-bottom-color:rgba(16,45,82,.10)}
+    :root:not(.theme-dark) .note{color:#6b7a95}
+    :root:not(.theme-dark) .step{background:#fff;border-color:var(--line)}
+    :root:not(.theme-dark) .step:hover{background:#f2f7ff;border-color:rgba(23,103,196,.28)}
+    :root:not(.theme-dark) .band{background:linear-gradient(120deg,rgba(46,168,255,.12),rgba(111,92,255,.09));border-color:var(--line)}
+    :root:not(.theme-dark) .band div b{background:linear-gradient(120deg,#1f7fe0,#1767c4);-webkit-background-clip:text;background-clip:text}
+    :root:not(.theme-dark) .band div span{color:#6b7a95}
+    :root:not(.theme-dark) .q{background:#fff;border-color:var(--line)}
+    :root:not(.theme-dark) .q button{color:#0b1224}
+    :root:not(.theme-dark) .q button i{border-color:rgba(16,45,82,.18);color:#1767c4}
+    :root:not(.theme-dark) .cinfo p{color:#1a2740}
+    :root:not(.theme-dark) .fgrid h5,.cinfo h4,.filters button,.prod .tag{letter-spacing:.14em}
+    :root:not(.theme-dark) form{background:#fff;border-color:var(--line);box-shadow:0 14px 30px -26px rgba(12,32,64,.7)}
+    :root:not(.theme-dark) input,select,textarea{background:#f7f9fc;color:#0b1224;border-color:rgba(16,45,82,.16)}
+    :root:not(.theme-dark) label{color:#6b7a95}
+    :root:not(.theme-dark) .hint{color:#7b89a3}
+    :root:not(.theme-dark) footer{background:#eef3fa;border-top-color:var(--line)}
+    :root:not(.theme-dark) .fgrid a,.fgrid p{color:#4b5877}
+    :root:not(.theme-dark) .fgrid a:hover{color:var(--accent)}
+    :root:not(.theme-dark) .fbot{border-top-color:rgba(16,45,82,.10);color:#7b89a3}
+    :root:not(.theme-dark) .modal{background:rgba(12,20,38,.55)}
+    :root:not(.theme-dark) .modal-box{background:#fff;border-color:rgba(16,45,82,.14)}
+    :root:not(.theme-dark) .modal-box .mp{background:radial-gradient(circle at 50% 40%,#eaf3ff,#f8fbff);border-color:var(--line)}
+    :root:not(.theme-dark) .modal-box .specs div{border-bottom-color:rgba(16,45,82,.12)}
+    :root:not(.theme-dark) .modal-box .specs span:first-child{color:#7b89a3}
+    :root:not(.theme-dark) .close{background:#fff;color:#0b1224;border-color:rgba(16,45,82,.16)}
+    :root:not(.theme-dark) .mobile-cta{color:#fff}
+    :root:not(.theme-dark) .q.open .a{color:#5a6883}
+  }
+  /* forced light theme */
+  html.theme-light{--bg:#f4f7fc; --bg2:#eaf0f8;
+      --panel:rgba(16,42,80,.04); --panel2:rgba(16,42,80,.07);
+      --line:rgba(16,45,82,.12); --line2:rgba(16,45,82,.24);
+      --txt:#0b1224; --muted:#55637f; --dim:#7b89a3;
+      --accent:#1767c4;}
+  html.theme-light body{background:#f4f7fc;color:var(--txt)}
+  html.theme-light body::before{background:
+        radial-gradient(900px 600px at 78% -6%, rgba(46,168,255,.20), transparent 60%),
+        radial-gradient(800px 500px at 8% 12%, rgba(111,92,255,.10), transparent 62%),
+        radial-gradient(700px 500px at 50% 108%, rgba(46,168,255,.10), transparent 65%);}
+  html.theme-light .logo .name .nm-led{color:#0b1224}
+  html.theme-light .logo .sub{color:#8896ae}
+  html.theme-light .logo .bl-dark{display:none}
+  html.theme-light .logo .bl-light{display:block}
+  html.theme-light .fcard{background:#eaf1fa;border-color:#dbe6f5}
+  html.theme-light .fcard .im{background:#e3ecf8}
+  html.theme-light header{background:rgba(248,251,255,.82)}
+  html.theme-light header.scrolled{background:rgba(248,251,255,.95);border-bottom-color:var(--line)}
+  html.theme-light .menu a{color:#3c4a66}
+  html.theme-light .menu a:hover,.menu a.active{color:#0b1224}
+  html.theme-light .menu.open{background:#fff;border-bottom-color:var(--line)}
+  html.theme-light .nav-backdrop{background:rgba(12,20,38,.32)}
+  html.theme-light .burger{color:#0b1224;border-color:rgba(16,45,82,.16)}
+  html.theme-light .btn{color:#1a2740;border-color:rgba(16,45,82,.18);background:#fff}
+  html.theme-light .btn.ghost:hover{background:#eef3fa;border-color:var(--accent)}
+  html.theme-light .btn.primary{color:#fff;background:linear-gradient(120deg,#2ea8ff,#1f7fe0)}
+  html.theme-light .hero h1 em{background:linear-gradient(100deg,#2ea8ff,#1767c4 45%,#6f5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  html.theme-light .hero p.lead{color:#4b5877}
+  html.theme-light .hero-facts div span{color:#7b89a3}
+  html.theme-light .hero-visual .halo{background:radial-gradient(circle at 50% 50%,rgba(46,168,255,.22),rgba(111,92,255,.08) 45%,transparent 70%)}
+  html.theme-light .chip{background:rgba(255,255,255,.92);border-color:rgba(16,45,82,.14);color:#1a2740;box-shadow:0 12px 26px -18px rgba(12,32,64,.55)}
+  html.theme-light .strip{background:#fff;border-color:var(--line)}
+  html.theme-light .strip-track{color:#5a6a86}
+  html.theme-light .eyebrow{color:#1767c4}
+  html.theme-light .eyebrow::before{background:linear-gradient(90deg,var(--accent),transparent)}
+  html.theme-light .cat,.prod{background:#fff;border-color:var(--line);box-shadow:0 12px 26px -24px rgba(12,32,64,.75)}
+  html.theme-light .cat .tx,.prod .tx{border-top-color:rgba(16,45,82,.08)}
+  html.theme-light .cat p,.prod .meta{color:#6b7a95}
+  html.theme-light .prod .tag{color:#1767c4}
+  html.theme-light .cat .go{background:#fff;color:#1767c4;border-color:rgba(16,45,82,.16)}
+  html.theme-light .ph{background:radial-gradient(circle at 50% 45%,#0a1a3c,#061024);border-radius:14px;margin:10px 10px 0}
+  html.theme-light .cat .ph{margin:0;border-radius:0;background:transparent}
+  html.theme-light .filters button{background:#fff;color:#4b5877;border-color:var(--line)}
+  html.theme-light .filters button.on{color:#fff;border-color:transparent}
+  html.theme-light .tech-visual{background:#fff;border-color:var(--line)}
+  html.theme-light .tech-visual .cap{background:rgba(255,255,255,.92);color:#1767c4;border-color:var(--line)}
+  html.theme-light .feat .ic{background:rgba(23,103,196,.08);border-color:rgba(23,103,196,.22);color:#1767c4}
+  html.theme-light .feat p,.step p,.q .a,.cinfo h4{color:#5a6883}
+  html.theme-light table.spec th{color:#5a6883;border-bottom-color:rgba(16,45,82,.10)}
+  html.theme-light table.spec td{color:#1a2740;border-bottom-color:rgba(16,45,82,.10)}
+  html.theme-light .note{color:#6b7a95}
+  html.theme-light .step{background:#fff;border-color:var(--line)}
+  html.theme-light .step:hover{background:#f2f7ff;border-color:rgba(23,103,196,.28)}
+  html.theme-light .band{background:linear-gradient(120deg,rgba(46,168,255,.12),rgba(111,92,255,.09));border-color:var(--line)}
+  html.theme-light .band div b{background:linear-gradient(120deg,#1f7fe0,#1767c4);-webkit-background-clip:text;background-clip:text}
+  html.theme-light .band div span{color:#6b7a95}
+  html.theme-light .q{background:#fff;border-color:var(--line)}
+  html.theme-light .q button{color:#0b1224}
+  html.theme-light .q button i{border-color:rgba(16,45,82,.18);color:#1767c4}
+  html.theme-light .cinfo p{color:#1a2740}
+  html.theme-light .fgrid h5,.cinfo h4,.filters button,.prod .tag{letter-spacing:.14em}
+  html.theme-light form{background:#fff;border-color:var(--line);box-shadow:0 14px 30px -26px rgba(12,32,64,.7)}
+  html.theme-light input,select,textarea{background:#f7f9fc;color:#0b1224;border-color:rgba(16,45,82,.16)}
+  html.theme-light label{color:#6b7a95}
+  html.theme-light .hint{color:#7b89a3}
+  html.theme-light footer{background:#eef3fa;border-top-color:var(--line)}
+  html.theme-light .fgrid a,.fgrid p{color:#4b5877}
+  html.theme-light .fgrid a:hover{color:var(--accent)}
+  html.theme-light .fbot{border-top-color:rgba(16,45,82,.10);color:#7b89a3}
+  html.theme-light .modal{background:rgba(12,20,38,.55)}
+  html.theme-light .modal-box{background:#fff;border-color:rgba(16,45,82,.14)}
+  html.theme-light .modal-box .mp{background:radial-gradient(circle at 50% 40%,#eaf3ff,#f8fbff);border-color:var(--line)}
+  html.theme-light .modal-box .specs div{border-bottom-color:rgba(16,45,82,.12)}
+  html.theme-light .modal-box .specs span:first-child{color:#7b89a3}
+  html.theme-light .close{background:#fff;color:#0b1224;border-color:rgba(16,45,82,.16)}
+  html.theme-light .mobile-cta{color:#fff}
+  html.theme-light .q.open .a{color:#5a6883}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="logo" href="#/home" aria-label="BiLED.CN">
+      <img class="brandlogo bl-dark" src="assets/img/JYaDbcDkBouTi7xSCewcle68nbc.png" alt="BiLED.CN" width="1000" height="280">
+      <img class="brandlogo bl-light" src="assets/img/Zf9tbONgZojn0YxQdeXckE0ynEe.png" alt="BiLED.CN" width="1000" height="280">
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#/home" data-nav="home">Home</a>
+      <a href="#/products" data-nav="products">Products</a>
+      <a href="#/tech" data-nav="tech">Technology</a>
+      <a href="#/oem" data-nav="oem">OEM &amp; ODM</a>
+      <a href="#/factory" data-nav="factory">Factory</a>
+      <a href="#/contact" data-nav="contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+      <a class="btn ghost" href="mailto:sales@biled.cn">sales@biled.cn</a>
+      <a class="btn primary" href="#/contact">Get a quote</a>
+      <button class="burger" id="burger" aria-label="menu">☰</button>
+    </div>
+  </div>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+</header>
+
+<!-- ================= HOME ================= -->
+<main class="view on" data-view="home">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">China Manufacturer · Since 2013</span>
+        <h1>Bi-LED projector lenses, <em>engineered for beam.</em></h1>
+        <p class="lead">biled.cn designs and manufactures bi-function LED projector modules, matrix light modules and fog lamp projectors in Jiaxing, China — with in-house freeform optics, die-cast housings, assembly and photometric testing.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#/products">Browse the catalogue</a>
+          <a class="btn ghost" href="#/contact">Request datasheet &amp; samples</a>
+        </div>
+        <div class="hero-facts">
+          <div><b>12+</b><span>Years in lighting</span></div>
+          <div><b>40+</b><span>Export markets</span></div>
+          <div><b>500K</b><span>Pcs / month</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="halo"></div>
+        <img src="assets/img/WfOsbZQOKo33N6xqWFvcOt9Cnvb.jpg" alt="Five-lens compound eye Bi-LED module">
+        <div class="chip c1"><i></i>Sharp 15° cut-off</div>
+        <div class="chip c2"><i></i>LHD / RHD tooling</div>
+        <div class="chip c3"><i></i>5-lens compound eye</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="strip-track">
+      <span>Bi-LED projector</span><span>Matrix modules</span><span>Direct-shot headlights</span><span>Plug &amp; play modules</span><span>Fog lamp projectors</span><span>Grille &amp; off-road lights</span>
+      <span>Bi-LED projector</span><span>Matrix modules</span><span>Direct-shot headlights</span><span>Plug &amp; play modules</span><span>Fog lamp projectors</span><span>Grille &amp; off-road lights</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Product lines</span>
+        <h2>Seven product families, one optical platform</h2>
+        <p>From a single 3-inch bi-function projector to a four-lens matrix cube — every family shares the same freeform reflector design, thermal architecture and QC standard.</p>
+      </div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv" style="display:flex;justify-content:space-between;align-items:flex-end;max-width:none;gap:24px;flex-wrap:wrap">
+        <div>
+          <span class="eyebrow">Best sellers</span>
+          <h2 style="margin-bottom:8px">Popular modules</h2>
+          <p>Models our distributors re-order most. Custom beam, housing colour and logo available on all of them.</p>
+        </div>
+        <a class="btn ghost" href="#/products">View all products →</a>
+      </div>
+      <div class="prod-grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="band rv">
+        <div><b>12,000 m²</b><span>Production area</span></div>
+        <div><b>100%</b><span>Aging test before packing</span></div>
+        <div><b>15–20 d</b><span>Sample lead time</span></div>
+        <div><b>OEM / ODM</b><span>Private label welcome</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap tech">
+      <div class="tech-visual rv">
+        <img src="assets/img/VaPJbWus1od9xCxrddHcNgEenEf.jpg" alt="Bi-LED projector module with heat pipe cooling">
+        <div class="cap">Dual direct-shot module · copper heat pipe</div>
+      </div>
+      <div>
+        <span class="eyebrow">Technology</span>
+        <h2 style="font-size:clamp(26px,3.2vw,38px);margin:16px 0 12px">Optics, thermal, structure — designed in house</h2>
+        <p class="muted" style="font-size:15px">We simulate in Zemax and Speos before a tool is cut, so the beam you approve on paper is the beam you receive in production.</p>
+        <div class="feat">
+          <div class="row">
+            <div class="ic">◈</div>
+            <div><h4>Freeform reflector design</h4><p>Non-imaging freeform surfaces, moulded in high-temperature PC, giving a sharp cut-off with a wide 40° spread and a 200 m hot spot.</p></div>
+          </div>
+          <div class="row">
+            <div class="ic">≋</div>
+            <div><h4>Thermal architecture</h4><p>Copper heat pipe bonded to a die-cast A380 housing keeps the LED junction under 85 °C at 55 W continuous, so output does not fade after hours of use.</p></div>
+          </div>
+          <div class="row">
+            <div class="ic">⛭</div>
+            <div><h4>Assembly tolerance</h4><p>Hard tooling fixtures hold optical alignment within ±0.4°, which is what keeps the cut-off line flat when the module is installed in a housing.</p></div>
+          </div>
+          <div class="row">
+            <div class="ic">⌁</div>
+            <div><h4>Optional smart control</h4><p>App / CAN-controlled colour temperature and DRL modes available on the Dawn (H1) series for premium retrofit brands.</p></div>
+          </div>
+        </div>
+        <a class="btn ghost" href="#/tech" style="margin-top:30px">See the technology page</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">Working with us</span>
+        <h2>From beam target to pallet</h2>
+        <p>A five-step OEM flow, whether you need 50 pieces for a pilot or 20,000 a year.</p>
+      </div>
+      <div class="steps">
+        <div class="step rv"><div class="n">STEP 01</div><h4>Requirement</h4><p>Send your vehicle model, beam target and price band. We reply with 2–3 matching modules.</p></div>
+        <div class="step rv"><div class="n">STEP 02</div><h4>Optical design</h4><p>Zemax + Speos simulation, photometric report and 3D drawing for your approval.</p></div>
+        <div class="step rv"><div class="n">STEP 03</div><h4>Tooling &amp; samples</h4><p>Hard tooling, sample build and beam validation in 15–20 days.</p></div>
+        <div class="step rv"><div class="n">STEP 04</div><h4>Validation</h4><p>Photometric, thermal cycling, IP, vibration and 8 h aging tests, with reports.</p></div>
+        <div class="step rv"><div class="n">STEP 05</div><h4>Mass production</h4><p>Private label, retail packaging, 25–35 days to ship from Ningbo or Shanghai.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv center">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions buyers ask first</h2>
+      </div>
+      <div class="faq" id="faqHome"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap" style="text-align:center">
+      <div class="band rv" style="display:block;padding:48px 34px">
+        <h2 style="font-size:clamp(24px,3vw,34px);margin-bottom:12px">Send us your beam target</h2>
+        <p class="muted" style="max-width:600px;margin:0 auto 26px">Tell us the vehicle, the market and the target price. You will get a spec sheet and a quotation within one working day.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a class="btn primary" href="#/contact">Get a quotation</a>
+          <a class="btn ghost" href="mailto:sales@biled.cn">sales@biled.cn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= PRODUCTS ================= -->
+<main class="view" data-view="products">
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Catalogue</span>
+        <h2>Bi-LED projector &amp; module range</h2>
+        <p>Every model below is in production. Click a product for typical specifications, or ask us for the full datasheet with photometric curves.</p>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="prod-grid" id="allGrid"></div>
+      <p class="note">Images show production modules. Housing colour, connector, beam pattern (LHD / RHD) and logo can be customised. Specifications are typical values — request the model datasheet for the exact figures.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="spec-wrap">
+        <div>
+          <span class="eyebrow">Typical specification</span>
+          <h2 style="font-size:clamp(24px,3vw,34px);margin:14px 0 18px">Platform-level parameters</h2>
+          <table class="spec">
+            <tr><th>Light source</th><td>Automotive-grade CSP / high-power LED (Osram, Lumileds, Cree on request)</td></tr>
+            <tr><th>Input voltage</th><td>DC 9–16 V, 12 V nominal</td></tr>
+            <tr><th>Power per module</th><td>25–55 W depending on model</td></tr>
+            <tr><th>Luminous flux</th><td>3,000–8,000 lm per module (model dependent)</td></tr>
+            <tr><th>Colour temperature</th><td>5,500 K / 6,000 K / 6,500 K / 3,000 K</td></tr>
+            <tr><th>Beam pattern</th><td>LHD / RHD tooling, ECE-style cut-off</td></tr>
+            <tr><th>Lens</th><td>Hard-coated PMMA or glass</td></tr>
+            <tr><th>Housing</th><td>Die-cast A380 aluminium, anodised</td></tr>
+            <tr><th>Cooling</th><td>Copper heat pipe + finned heatsink (+ fan on high-power models)</td></tr>
+            <tr><th>Operating temperature</th><td>−40 °C to +85 °C</td></tr>
+            <tr><th>Rated life</th><td>≥ 30,000 h</td></tr>
+            <tr><th>Warranty</th><td>12–24 months, by model</td></tr>
+          </table>
+        </div>
+        <div>
+          <div class="tech-visual">
+            <img src="assets/img/Q4M6bADYsoE9uKxGujDc6ovUnrd.jpg" alt="Three-lens matrix LED module">
+            <div class="cap">3-lens matrix module</div>
+          </div>
+          <h3 style="font-size:17px;margin:26px 0 8px">What we can customise</h3>
+          <p class="muted" style="font-size:14px">Beam pattern and cut-off shape · housing colour and finish · connector type · cable length · laser logo · retail box and manual · colour temperature · DRL / sequential functions.</p>
+          <div class="note" style="border-left:2px solid rgba(255,197,66,.5);padding-left:12px;margin-top:20px">
+            <strong style="color:#ffc542">Compliance note:</strong> these products are <em>components</em>. Type approval (E-mark, CCC, FMVSS 108) applies to the complete lamp assembly, not to the module alone. We supply photometric and test reports to support your homologation; retrofit use may be restricted by local road regulations, which the buyer is responsible for verifying.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= TECH ================= -->
+<main class="view" data-view="tech">
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Technology</span>
+        <h2>How a beam is built</h2>
+        <p>A Bi-LED module is an optical system, a thermal system and a mechanical system at once. Here is what we control on each.</p>
+      </div>
+
+      <div class="tech" style="margin-bottom:64px">
+        <div class="tech-visual">
+          <img src="assets/img/AzEbb2jlKoECVcxy9qtcCkirnyf.jpg" alt="Bi-LED projector module side view">
+          <div class="cap">Bi-function projector</div>
+        </div>
+        <div>
+          <span class="eyebrow">01 — Optics</span>
+          <h3 style="font-size:26px;margin:14px 0 12px">Freeform reflector + aspheric lens</h3>
+          <p class="muted">The reflector shapes the beam; the lens projects it. We simulate both in Zemax, then verify in a 25 m photometric darkroom. Result: a cut-off that is flat to ±0.4°, a 15° left kick-up for road signs, and enough intensity at 75 R to reach 200 m — without glare into oncoming traffic.</p>
+          <div class="feat">
+            <div class="row"><div class="ic">◈</div><div><h4>Bi-function shutter</h4><p>Solenoid-driven shield switches low to high beam in under 120 ms, with a mechanical fail-safe to low beam.</p></div></div>
+            <div class="row"><div class="ic">◎</div><div><h4>LHD / RHD tooling</h4><p>Separate moulds for left- and right-hand traffic markets, so the kick-up is on the correct side.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tech" style="margin-bottom:64px">
+        <div style="order:2">
+          <div class="tech-visual">
+            <img src="assets/img/DSpEb8NnGoPlnGxYMQVcCrJMnDd.jpg" alt="Direct-shot LED headlight module">
+            <div class="cap">Dual direct-shot module</div>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">02 — Thermal</span>
+          <h3 style="font-size:26px;margin:14px 0 12px">Heat pipe, die-cast body, no fade</h3>
+          <p class="muted">LED modules lose output before they fail. We bond a copper heat pipe to the LED board and cast the housing in A380 aluminium with 6–8 mm fins, keeping the junction below 85 °C at 55 W. Every unit runs an 8-hour aging test; the photometric output is re-measured after it.</p>
+          <div class="feat">
+            <div class="row"><div class="ic">≋</div><div><h4>Measured, not estimated</h4><p>Thermal imaging per batch, recorded and available with the shipping documents.</p></div></div>
+            <div class="row"><div class="ic">⌁</div><div><h4>Sealed to IP67</h4><p>Gasket + silicone potting on the cable exit; salt spray tested for coastal markets.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tech">
+        <div class="tech-visual">
+          <img src="assets/img/NMNmbTnXmom1XmxGGJPc98wKnDf.jpg" alt="Dawn series projector module">
+          <div class="cap">Dawn H1 series</div>
+        </div>
+        <div>
+          <span class="eyebrow">03 — Control</span>
+          <h3 style="font-size:26px;margin:14px 0 12px">App-tunable colour and DRL</h3>
+          <p class="muted">On the Dawn (H1) series the driver is Bluetooth-enabled: installers can set colour temperature, DRL pattern and sequential indicator behaviour from a phone, then lock the profile. Useful for premium retrofit shops that want one SKU to serve many customer tastes.</p>
+          <div class="feat">
+            <div class="row"><div class="ic">⛭</div><div><h4>One SKU, many looks</h4><p>Fewer part numbers for distributors; the look is set at installation.</p></div></div>
+            <div class="row"><div class="ic">◈</div><div><h4>Lockable profile</h4><p>Profiles can be password-protected for OEM customers who need a fixed signature.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Validation</span>
+        <h2>What every batch goes through</h2>
+      </div>
+      <div class="band" style="grid-template-columns:repeat(3,1fr)">
+        <div><b>Photometric</b><span>25 m darkroom, beam &amp; cut-off</span></div>
+        <div><b>Thermal</b><span>−40 °C / +85 °C cycling, 8 h aging</span></div>
+        <div><b>Mechanical</b><span>Vibration, drop, IP67 water test</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= OEM ================= -->
+<main class="view" data-view="oem">
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">OEM &amp; ODM</span>
+        <h2>Build it under your own brand</h2>
+        <p>Most of our volume ships with the customer's logo on the housing and their SKU on the box. Here is how that works, and what it costs in time.</p>
+      </div>
+      <div class="steps" style="grid-template-columns:repeat(5,1fr)">
+        <div class="step"><div class="n">01</div><h4>Brief</h4><p>Vehicle list, beam target, market, target FOB price, packaging expectation.</p></div>
+        <div class="step"><div class="n">02</div><h4>Design</h4><p>Module selection or new freeform design; 3D drawing and photometric simulation for approval.</p></div>
+        <div class="step"><div class="n">03</div><h4>Sample</h4><p>1–5 pcs, 15–20 days, including your logo if artwork is ready.</p></div>
+        <div class="step"><div class="n">04</div><h4>Validate</h4><p>Beam, thermal, IP and aging reports; packaging and drop test.</p></div>
+        <div class="step"><div class="n">05</div><h4>Produce</h4><p>25–35 days for the first order, 20–25 days for repeats.</p></div>
+      </div>
+
+      <div class="spec-wrap" style="margin-top:56px">
+        <div>
+          <h3 style="font-size:20px;margin-bottom:14px">Commercial terms</h3>
+          <table class="spec">
+            <tr><th>MOQ</th><td>50 pcs per model (mixed models allowed above 200 pcs)</td></tr>
+            <tr><th>Sample order</th><td>1–5 pcs, sample cost refundable on the first bulk order</td></tr>
+            <tr><th>Lead time</th><td>Samples 15–20 days · bulk 25–35 days</td></tr>
+            <tr><th>Trade terms</th><td>EXW / FOB Ningbo or Shanghai / CIF</td></tr>
+            <tr><th>Payment</th><td>30% deposit, 70% before shipment (T/T); other terms on request</td></tr>
+            <tr><th>Packing</th><td>Neutral carton, or private label box with your artwork</td></tr>
+            <tr><th>Customisation</th><td>Laser logo, housing colour, connector, cable length, beam pattern</td></tr>
+            <tr><th>Documentation</th><td>Photometric report, thermal report, RoHS / REACH declaration</td></tr>
+          </table>
+        </div>
+        <div>
+          <h3 style="font-size:20px;margin-bottom:14px">What we need from you</h3>
+          <p class="muted" style="font-size:14px">To quote quickly, send us:</p>
+          <table class="spec" style="margin-top:10px">
+            <tr><th>1</th><td>Vehicle make / model and year, or the housing you are fitting into</td></tr>
+            <tr><th>2</th><td>Target market (LHD / RHD, road-legal or off-road)</td></tr>
+            <tr><th>3</th><td>Annual quantity and first-order quantity</td></tr>
+            <tr><th>4</th><td>Target landed or FOB price</td></tr>
+            <tr><th>5</th><td>Logo / packaging files, if private label</td></tr>
+          </table>
+          <div class="tech-visual" style="margin-top:24px">
+            <img src="assets/img/Q4NFbFGC3oaNopxrwKVcYXugnvh.jpg" alt="Matrix module with bracket">
+            <div class="cap">OEM bracket version</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FACTORY ================= -->
+<main class="view" data-view="factory">
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Factory</span>
+        <h2>Jiaxing, Zhejiang — 12,000 m²</h2>
+        <p>Optical design, tooling, die-casting supply, SMT, module assembly, photometric testing and packing under one roof. That is why a custom beam takes weeks, not quarters.</p>
+      </div>
+
+      <div class="band" style="margin-bottom:56px">
+        <div><b>12,000 m²</b><span>Plant area</span></div>
+        <div><b>500K</b><span>Modules / month</span></div>
+        <div><b>120</b><span>Staff, 14 engineers</span></div>
+        <div><b>40+</b><span>Export countries</span></div>
+      </div>
+
+      <div class="sec-head" style="margin-bottom:26px">
+        <span class="eyebrow">On-site photos</span>
+        <h3 style="font-size:24px;margin:12px 0 10px">Inside the plant</h3>
+        <p>Engineering bench, component staging, assembly lines and workstations — shot on the floor in Jiaxing.</p>
+      </div>
+
+      <div class="fgal">
+        <figure class="fcard">
+          <div class="im"><img src="assets/img/PtgvbQKhDoAH4mxwk88cvi6Mn8f.jpg" alt="Engineering workstation with CAD monitors at the Jiaxing plant"></div>
+          <figcaption><b>Engineering &amp; R&amp;D</b><span>Optical and mechanical development benches</span></figcaption>
+        </figure>
+        <figure class="fcard">
+          <div class="im"><img src="assets/img/MZSObr9mUoJuqIxUT83cAXc6n2d.jpg" alt="Racked components and blue crates in the staging area"></div>
+          <figcaption><b>Component staging</b><span>Incoming parts and semi-finished modules</span></figcaption>
+        </figure>
+        <figure class="fcard">
+          <div class="im"><img src="assets/img/AEXVbYtvcoiMCYxYwl0cf14fnBh.jpg" alt="Assembly hall with packing stations and marked walkways"></div>
+          <figcaption><b>Assembly hall</b><span>Line layout and work-in-progress flow</span></figcaption>
+        </figure>
+        <figure class="fcard">
+          <div class="im"><img src="assets/img/At4XbBdBWomO1nxxQnkcTDu2n3f.jpg" alt="Operator assembling modules at a workstation"></div>
+          <figcaption><b>Assembly workstation</b><span>Manual fitting and in-process checks</span></figcaption>
+        </figure>
+        <figure class="fcard">
+          <div class="im"><img src="assets/img/YVS1bSTdMoGxXuxjXHjc8Fyvnng.jpg" alt="Workbench with trays and production equipment"></div>
+          <figcaption><b>Equipment &amp; tooling</b><span>Production equipment and test stations</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="tech" style="margin-bottom:56px">
+        <div class="tech-visual">
+          <img src="assets/img/B8fcbMQRzoiHtpxqFTecSz08nOs.jpg" alt="Bi-LED projector modules">
+          <div class="cap">Bi-function projector line</div>
+        </div>
+        <div>
+          <span class="eyebrow">Quality</span>
+          <h3 style="font-size:26px;margin:14px 0 16px">Four gates before packing</h3>
+          <div class="feat">
+            <div class="row"><div class="ic">1</div><div><h4>IQC</h4><p>LED binning, lens transmission and housing dimensions checked per lot.</p></div></div>
+            <div class="row"><div class="ic">2</div><div><h4>In-process</h4><p>Optical alignment fixture, torque control on the shutter and heat pipe bonding.</p></div></div>
+            <div class="row"><div class="ic">3</div><div><h4>Aging</h4><p>8 h continuous burn-in on every unit, then a second photometric check.</p></div></div>
+            <div class="row"><div class="ic">4</div><div><h4>OQC</h4><p>AQL sampling on beam pattern, IP seal, packing and label accuracy.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cat-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="cat"><div class="ph"><img src="assets/img/EyVDb0qhJol9HCxfAKacPZZqn4d.jpg" alt="Matrix module"></div><div class="tx"><h3>Module assembly</h3><p>Clean benches for lens seating, shutter timing and connector potting.</p></div></div>
+        <div class="cat"><div class="ph"><img src="assets/img/KYB3bNl9joE8MgxLqN0cq7InnBd.jpg" alt="Plug and play module"></div><div class="tx"><h3>Test darkroom</h3><p>25 m photometric tunnel for beam pattern, intensity and cut-off verification.</p></div></div>
+        <div class="cat"><div class="ph"><img src="assets/img/ZWRZbIygDoG8TsxHUQHcieRonXf.jpg" alt="Off-road light bar"></div><div class="tx"><h3>Off-road range</h3><p>Grille and pod lights for 4×4, truck and off-road brands.</p></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= CONTACT ================= -->
+<main class="view" data-view="contact">
+  <section style="padding-top:56px">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2>Tell us what you need to build</h2>
+        <p>Send the vehicle, the market and the quantity — we reply with a spec sheet, a quotation and, if useful, a sample offer.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="cinfo">
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:sales@biled.cn">sales@biled.cn</a></p>
+          </div>
+          <div>
+            <h4>Website</h4>
+            <p>biled.cn</p>
+          </div>
+          <div>
+            <h4>Factory</h4>
+            <p>Jiaxing, Zhejiang, China</p>
+          </div>
+          <div>
+            <h4>Working hours</h4>
+            <p>Mon–Sat, 08:30–18:00 (GMT+8)</p>
+          </div>
+          <div>
+            <h4>Response time</h4>
+            <p>Within 1 working day</p>
+          </div>
+        </div>
+
+        <form id="inqForm" action="https://formsubmit.co/sales@biled.cn" method="POST" target="_blank">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_subject" value="New website enquiry (biled.cn)">
+          <div class="f2">
+            <div><label>Name</label><input name="name" required placeholder="Your name"></div>
+            <div><label>Company</label><input name="company" placeholder="Company name"></div>
+          </div>
+          <div class="f2">
+            <div><label>Email</label><input name="email" type="email" required placeholder="you@company.com"></div>
+            <div><label>Country</label><input name="country" placeholder="Country / market"></div>
+          </div>
+          <div class="f2">
+            <div><label>Product interest</label>
+              <select name="product">
+                <option>Bi-LED projector lens</option>
+                <option>Matrix light module</option>
+                <option>Dual direct-shot headlight</option>
+                <option>Plug &amp; play module</option>
+                <option>Dawn (H1) series</option>
+                <option>Fog lamp projector</option>
+                <option>Grille / off-road light</option>
+                <option>OEM / ODM project</option>
+              </select>
+            </div>
+            <div><label>Quantity</label>
+              <select name="qty">
+                <option>Sample (1–5 pcs)</option>
+                <option>50–200 pcs</option>
+                <option>200–1,000 pcs</option>
+                <option>1,000+ pcs</option>
+              </select>
+            </div>
+          </div>
+          <div><label>Message</label><textarea name="msg" placeholder="Vehicle model, beam requirement, target price, anything else we should know."></textarea></div>
+          <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+            <button class="btn primary" type="submit">Send enquiry</button>
+            <span class="hint">Your enquiry goes to sales@biled.cn · first submission needs email confirmation</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo foot-brand" href="#/home" aria-label="BiLED.CN">
+          <img class="brandlogo bl-dark" src="assets/img/JYaDbcDkBouTi7xSCewcle68nbc.png" alt="BiLED.CN" width="1000" height="280">
+          <img class="brandlogo bl-light" src="assets/img/Zf9tbONgZojn0YxQdeXckE0ynEe.png" alt="BiLED.CN" width="1000" height="280">
+        </a>
+        <p style="max-width:320px;line-height:1.7">Bi-LED projector lenses, matrix modules and fog lamp projectors, manufactured in Jiaxing, China. OEM &amp; ODM for distributors and retrofit brands worldwide.</p>
+      </div>
+      <div>
+        <h5>Products</h5>
+        <a href="#/products">Bi-LED projector lens</a>
+        <a href="#/products">Matrix light module</a>
+        <a href="#/products">Dual direct-shot</a>
+        <a href="#/products">Plug &amp; play module</a>
+        <a href="#/products">Fog lamp projector</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="#/tech">Technology</a>
+        <a href="#/oem">OEM &amp; ODM</a>
+        <a href="#/factory">Factory</a>
+        <a href="#/contact">Contact</a>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <a href="mailto:sales@biled.cn">sales@biled.cn</a>
+        <p>Jiaxing, Zhejiang, China</p>
+        <p>Mon–Sat 08:30–18:00 GMT+8</p>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© <span id="yr"></span> biled.cn · All rights reserved.</span>
+      <span>Module components only — homologation applies to the complete lamp assembly.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-cta" href="#/contact">Get a quote · sales@biled.cn</a>
+
+<div class="modal" id="modal">
+  <div class="modal-box" id="modalBox" style="position:relative"></div>
+</div>
+
+<script>
+const IMG = {
+  '93-2': 'assets/img/B8fcbMQRzoiHtpxqFTecSz08nOs.jpg',
+  'A8': 'assets/img/K94AbpUOboXfX1xksCoc3i5zntf.jpg',
+  'D10': 'assets/img/ZeIabqhI2oQvv4xBvKFc0vKonhf.jpg',
+  'D100': 'assets/img/De5jbWYLCobWmHx3pnTcQUCKnsb.jpg',
+  'D50': 'assets/img/DZNcbStg2o2HRlxKXsHcLyUjnag.jpg',
+  'D60': 'assets/img/KYB3bNl9joE8MgxLqN0cq7InnBd.jpg',
+  'D60S': 'assets/img/FwecbAqafoQnBdxKaMGcf9LQnOg.jpg',
+  'D70': 'assets/img/DSpEb8NnGoPlnGxYMQVcCrJMnDd.jpg',
+  'D80': 'assets/img/BBw9b2dTpoySz7xGKskcbZ44n0f.jpg',
+  'E89': 'assets/img/JaPrbI0oKomcZBxffg2ccrl0n6c.jpg',
+  'E90': 'assets/img/TSSPbqQGBorDepx1QZYcEIGyn7e.jpg',
+  'FIVE': 'assets/img/WfOsbZQOKo33N6xqWFvcOt9Cnvb.jpg',
+  'FW100': 'assets/img/PbM9bex7forKWBxNMtMcZmB7nSf.jpg',
+  'FW200': 'assets/img/Ok0Fb8455oqqftxmmvNc8CJBnzb.jpg',
+  'FW300': 'assets/img/ZWRZbIygDoG8TsxHUQHcieRonXf.jpg',
+  'G10': 'assets/img/Opn8bQq8losLQvx04M9c7jL3nKw.jpg',
+  'G10D': 'assets/img/PmB7bUuQhopDwixzbaicCXdBn2e.jpg',
+  'G20': 'assets/img/KwBTbII4poNoUlxdZz2cuiPRnCd.jpg',
+  'G20D': 'assets/img/VaPJbWus1od9xCxrddHcNgEenEf.jpg',
+  'G30': 'assets/img/AzEbb2jlKoECVcxy9qtcCkirnyf.jpg',
+  'H1': 'assets/img/NMNmbTnXmom1XmxGGJPc98wKnDf.jpg',
+  'H1-1': 'assets/img/K18DbMSY4o9h5FxBROIcIKX6nBb.jpg',
+  'H1-2': 'assets/img/OTSRbC5QRoksZQxR1cmcooi0n4c.jpg',
+  'H1-3': 'assets/img/Wgkrb3V67o2vahx68FRcblN4nib.jpg',
+  'H1-4': 'assets/img/F78wb7CYWof5cdxm83Bc71zxnte.jpg',
+  'H1-5': 'assets/img/IIUlbiC0Eo8KDpxXo72cvK13nIh.jpg',
+  'H10': 'assets/img/CGW7bI1Gzougk9x7HGrcp7gDnLh.jpg',
+  'H50': 'assets/img/XY0tbV0gHoQLlyxG7GscRhmlnZd.jpg',
+  'M1-2': 'assets/img/EzWfb8G2UoZalDxKJ2ecoxddnQ6.jpg',
+  'M10': 'assets/img/ZGyRb2t5Roa1ppxe4Zocx9CznT4.jpg',
+  'M11': 'assets/img/U2pObeeFtoFmXvx4T3ecpO5Enrg.jpg',
+  'M12-2': 'assets/img/D4ombXNNRo7djfx5aaBcp6WInQf.jpg',
+  'M12-1': 'assets/img/KFlKbAzj9oOA03x1iCyctD7onMc.jpg',
+  'M18': 'assets/img/Q4NFbFGC3oaNopxrwKVcYXugnvh.jpg',
+  'M2': 'assets/img/QWx3bD2HKow7k7x7uwvcoB02nGb.jpg',
+  'M3': 'assets/img/Kyq6bgbsRoi6ehxgulnc5fJXnpc.jpg',
+  'M4': 'assets/img/JHIzbPBzYosKFNxfSVDcpGQtnhb.jpg',
+  'M5S': 'assets/img/EyVDb0qhJol9HCxfAKacPZZqn4d.jpg',
+  'M6': 'assets/img/Pb2PbioPko6cUPxCvLOcWVOVnug.jpg',
+  'M8': 'assets/img/HLIlbK35po9qgExjrCUcv9G5nDd.jpg',
+  'M9': 'assets/img/OdupbPZ4roHdlMxCPiVcGTaWnid.jpg',
+  'MATRIX3': 'assets/img/Q4M6bADYsoE9uKxGujDc6ovUnrd.jpg',
+  'MATRIX4': 'assets/img/YDlsb2NULoBLaexegCcchMaHnLb.jpg',
+  'MNEW1': 'assets/img/X3efbBUAAoiVcGxOmJicCpjnnQh.jpg',
+  'MNEW2': 'assets/img/NRD4bR4yvooDC1xovFEcIPQvnmb.jpg',
+};
+
+const PRODUCTS = [
+  {n:'G20',  cat:'Bi-LED projector',    img:'G20',    kw:'bi-function · 3 inch',  beam:'Bi-function (low + high)', pwr:'45–55 W', flux:'5,500 lm', note:'Flagship bi-function projector with 3-inch aspheric lens.'},
+  {n:'E89',  cat:'Bi-LED projector',    img:'E89',    kw:'bi-function · 3 inch',  beam:'Bi-function', pwr:'35–45 W', flux:'4,200 lm', note:'Universal 3-inch projector, the classic retrofit size.'},
+  {n:'H10',  cat:'Bi-LED projector',    img:'H10',    kw:'square bracket',        beam:'Bi-function', pwr:'35–45 W', flux:'4,200 lm', note:'Square bracket version for housings with limited depth.'},
+  {n:'93-2', cat:'Bi-LED projector',    img:'93-2',   kw:'black edition',         beam:'Bi-function', pwr:'45 W',    flux:'4,800 lm', note:'Black-coated variant for dark-chrome headlights.'},
+  {n:'G10',  cat:'Bi-LED projector',    img:'G10',    kw:'compact',               beam:'Bi-function', pwr:'30–40 W', flux:'3,800 lm', note:'Compact body for tight 2.5-inch installations.'},
+  {n:'G30',  cat:'Bi-LED projector',    img:'G30',    kw:'high output',           beam:'Bi-function', pwr:'50–55 W', flux:'6,000 lm', note:'High-output version with enlarged heatsink.'},
+
+  {n:'D10',  cat:'Dual direct-shot',    img:'D10',    kw:'dual cup · dual direct',beam:'Bi-function', pwr:'45 W',    flux:'5,000 lm', note:'Dual reflector cup with two direct-projection LEDs.'},
+  {n:'G20 TIR', cat:'Dual direct-shot', img:'G20D',   kw:'TIR cup · dual direct', beam:'Bi-function', pwr:'55 W',    flux:'6,500 lm', note:'TIR optic cup, sharpest cut-off in the range.'},
+  {n:'D70',  cat:'Dual direct-shot',    img:'D70',    kw:'square · dual direct',  beam:'Bi-function', pwr:'50 W',    flux:'5,800 lm', note:'Square form factor for modern slim headlights.'},
+  {n:'D10 TIR', cat:'Dual direct-shot', img:'G10D',   kw:'TIR · dual direct',     beam:'Bi-function', pwr:'45 W',    flux:'5,000 lm', note:'TIR version of the D10 platform.'},
+  {n:'H50',  cat:'Dual direct-shot',    img:'H50',    kw:'dual module',           beam:'Bi-function', pwr:'45 W',    flux:'4,800 lm', note:'Twin-lens module for wide vehicle fronts.'},
+  {n:'A8',   cat:'Dual direct-shot',    img:'A8',     kw:'round · dual direct',   beam:'Bi-function', pwr:'40 W',    flux:'4,500 lm', note:'Round housing, popular for motorcycle and UTV builds.'},
+
+  {n:'M2',   cat:'Matrix module',       img:'M2',     kw:'2-lens matrix',         beam:'Matrix / segment', pwr:'55 W', flux:'6,000 lm', note:'Two-lens matrix cube for custom headlight builds.'},
+  {n:'M6',   cat:'Matrix module',       img:'M6',     kw:'2-lens matrix',         beam:'Matrix / segment', pwr:'55 W', flux:'6,200 lm', note:'Updated matrix cube with improved thermal path.'},
+  {n:'M8',   cat:'Matrix module',       img:'M8',     kw:'2-lens matrix',         beam:'Matrix / segment', pwr:'60 W', flux:'6,800 lm', note:'High-output matrix cube, three-point mounting.'},
+  {n:'M18',  cat:'Matrix module',       img:'M18',    kw:'bracket version',       beam:'Matrix / segment', pwr:'55 W', flux:'6,000 lm', note:'Bracket-mounted version for OEM housings.'},
+  {n:'M5S',  cat:'Matrix module',       img:'M5S',    kw:'slim matrix',           beam:'Matrix / segment', pwr:'45 W', flux:'4,800 lm', note:'Slim profile for shallow housings.'},
+  {n:'M1-2', cat:'Matrix module',       img:'M1-2',   kw:'single cube',           beam:'Matrix / segment', pwr:'30 W', flux:'3,200 lm', note:'Compact single cube, stackable into 3- or 4-lens arrays.'},
+  {n:'Matrix 3', cat:'Matrix module',   img:'MATRIX3',kw:'3-lens array',          beam:'Matrix / segment', pwr:'90 W', flux:'9,600 lm', note:'Three-lens array module, machined frame.'},
+  {n:'Matrix 4', cat:'Matrix module',   img:'MATRIX4',kw:'4-lens array',          beam:'Matrix / segment', pwr:'120 W',flux:'12,800 lm',note:'Four-lens array for full matrix headlight projects.'},
+  {n:'Five-eye', cat:'Matrix module',   img:'FIVE',   kw:'5-lens compound eye',   beam:'Matrix / segment', pwr:'100 W',flux:'11,000 lm',note:'Five-lens compound eye module, the flagship of the range.'},
+
+  {n:'D60',  cat:'Plug & play',         img:'D60',    kw:'no-cut module',         beam:'Bi-function', pwr:'40 W',    flux:'4,500 lm', note:'Drop-in module for factory housings, no cutting.'},
+  {n:'D50',  cat:'Plug & play',         img:'D50',    kw:'no-cut module',         beam:'Bi-function', pwr:'35 W',    flux:'4,000 lm', note:'Compact plug-and-play body for H4 / H7 type housings.'},
+  {n:'D60S', cat:'Plug & play',         img:'D60S',   kw:'no-cut · slim',         beam:'Bi-function', pwr:'40 W',    flux:'4,500 lm', note:'Slim version of the D60 with side-exit cable.'},
+  {n:'D80',  cat:'Plug & play',         img:'D80',    kw:'no-cut · high output',  beam:'Bi-function', pwr:'50 W',    flux:'5,500 lm', note:'Higher output plug-and-play module.'},
+  {n:'E90',  cat:'Plug & play',         img:'E90',    kw:'universal',             beam:'Bi-function', pwr:'40 W',    flux:'4,500 lm', note:'Universal body fitting most 3-inch openings.'},
+
+  {n:'H1',   cat:'Dawn series',         img:'H1',     kw:'app control',           beam:'Bi-function', pwr:'45 W',    flux:'5,000 lm', note:'Bluetooth driver, colour temperature set from a phone.'},
+  {n:'H1-1', cat:'Dawn series',         img:'H1-1',   kw:'app control',           beam:'Bi-function', pwr:'45 W',    flux:'5,000 lm', note:'Dawn variant with shortened rear body.'},
+  {n:'H1-2', cat:'Dawn series',         img:'H1-2',   kw:'app control',           beam:'Bi-function', pwr:'45 W',    flux:'5,200 lm', note:'Dawn variant with enlarged heatsink.'},
+  {n:'H1-3', cat:'Dawn series',         img:'H1-3',   kw:'app control',           beam:'Bi-function', pwr:'45 W',    flux:'5,000 lm', note:'Dawn variant, side cable exit.'},
+  {n:'H1-4', cat:'Dawn series',         img:'H1-4',   kw:'app control',           beam:'Bi-function', pwr:'45 W',    flux:'5,000 lm', note:'Dawn variant for square bracket mounting.'},
+  {n:'H1-5', cat:'Dawn series',         img:'H1-5',   kw:'app control',           beam:'Bi-function', pwr:'45 W',    flux:'5,200 lm', note:'Dawn variant with DRL ring option.'},
+
+  {n:'M9',   cat:'Fog lamp projector',  img:'M9',     kw:'2.5 inch',              beam:'Fog / wide', pwr:'25 W',     flux:'2,800 lm', note:'2.5-inch fog projector, black body.'},
+  {n:'M10',  cat:'Fog lamp projector',  img:'M10',    kw:'2.0 inch',              beam:'Fog / wide', pwr:'20 W',     flux:'2,200 lm', note:'Compact 2-inch fog projector with copper trim.'},
+  {n:'M3',   cat:'Fog lamp projector',  img:'M3',     kw:'2.0 inch',              beam:'Fog / wide', pwr:'20 W',     flux:'2,400 lm', note:'Short body for tight bumper space.'},
+  {n:'M11',  cat:'Fog lamp projector',  img:'M11',    kw:'2.5 inch',              beam:'Fog / wide', pwr:'25 W',     flux:'2,800 lm', note:'Rounded housing, universal mounting.'},
+  {n:'M4',   cat:'Fog lamp projector',  img:'M4',     kw:'2.5 inch',              beam:'Fog / wide', pwr:'25 W',     flux:'2,600 lm', note:'Finned body for passive cooling.'},
+  {n:'M12-1',cat:'Fog lamp projector',  img:'M12-1',  kw:'2.5 inch · silver',     beam:'Fog / wide', pwr:'25 W',     flux:'3,000 lm', note:'Silver body version of the M12 platform.'},
+  {n:'M12-2',cat:'Fog lamp projector',  img:'M12-2',  kw:'2.5 inch · gold',       beam:'Fog / wide', pwr:'25 W',     flux:'3,000 lm', note:'Gold body version of the M12 platform.'},
+  {n:'M-N1', cat:'Fog lamp projector',  img:'MNEW1',  kw:'new platform',          beam:'Fog / wide', pwr:'25 W',     flux:'3,000 lm', note:'New 2026 fog platform, sealed connector.'},
+  {n:'M-N2', cat:'Fog lamp projector',  img:'MNEW2',  kw:'new platform',          beam:'Fog / wide', pwr:'25 W',     flux:'3,000 lm', note:'New 2026 fog platform, compact body.'},
+
+  {n:'FW100',cat:'Grille & off-road',   img:'FW100',  kw:'single pod',            beam:'Spot / flood', pwr:'15 W',   flux:'1,800 lm', note:'Single-pod grille light, IP68.'},
+  {n:'FW200',cat:'Grille & off-road',   img:'FW200',  kw:'dual pod',              beam:'Spot / flood', pwr:'30 W',   flux:'3,600 lm', note:'Dual-pod grille light with bracket kit.'},
+  {n:'FW300',cat:'Grille & off-road',   img:'FW300',  kw:'triple pod',            beam:'Spot / flood', pwr:'45 W',   flux:'5,400 lm', note:'Triple-pod grille light for 4×4 and truck.'},
+  {n:'D100', cat:'Grille & off-road',   img:'D100',   kw:'cube pod',              beam:'Spot / flood', pwr:'20 W',   flux:'2,400 lm', note:'Cube off-road pod with adjustable bracket.'}
+];
+
+const CATS = [
+  {k:'Bi-LED projector',   t:'Bi-LED projector lens', d:'3-inch bi-function projectors with solenoid shutter and sharp cut-off.', img:'G20'},
+  {k:'Matrix module',      t:'Matrix light module',   d:'2-, 3-, 4- and 5-lens matrix cubes for custom headlight builds.',        img:'MATRIX4'},
+  {k:'Dual direct-shot',   t:'Dual direct-shot',      d:'Direct-projection units without reflector, high intensity per watt.',    img:'G20D'},
+  {k:'Plug & play',        t:'Plug & play module',    d:'Drop-in modules that fit factory housings without cutting.',             img:'D60'},
+  {k:'Dawn series',        t:'Dawn (H1) series',      d:'App-tunable colour temperature and DRL, one SKU many looks.',           img:'H1'},
+  {k:'Fog lamp projector', t:'Fog lamp projector',    d:'Compact 2.0–2.5 inch fog projectors, sealed for daily use.',             img:'M9'},
+  {k:'Grille & off-road',  t:'Grille & off-road',     d:'Pod and grille lights for 4×4, truck and off-road brands.',              img:'FW300'},
+  {k:'OEM',                t:'OEM / ODM service',     d:'Your logo, your beam, your packaging — from 50 pcs per model.',          img:'M18'}
+];
+
+const FAQ = [
+  ['Are you a factory or a trading company?','We are a manufacturer. Optical design, tooling, assembly and photometric testing all happen in our plant in Jiaxing, Zhejiang. You are welcome to visit or ask for a video walk-through.'],
+  ['What is the MOQ?','50 pcs per model. Mixed models are accepted above 200 pcs in total. For a first trial we can ship 1–5 pcs as samples, and the sample cost is deducted from your first bulk order.'],
+  ['Can you customise the beam pattern or the logo?','Yes. We hold both LHD and RHD tooling, and can adjust the cut-off and spread to your target. Laser logo, housing colour, connector and packaging are all customisable from 200 pcs.'],
+  ['Do your modules come with E-mark or DOT?','Our products are components. Type approval (E-mark, CCC, FMVSS 108) is issued for the complete lamp assembly, not for the module alone. We provide photometric and test reports to support your own homologation.'],
+  ['What is the lead time?','Samples: 15–20 days. First bulk order: 25–35 days. Repeat orders: 20–25 days. We ship from Ningbo or Shanghai, and by express for samples.'],
+  ['Can I get a datasheet and a quotation?','Yes — tell us the vehicle model, target market and quantity through the contact form, and you will receive a spec sheet and quotation within one working day.']
+];
+
+// ---------- render ----------
+const $ = s => document.querySelector(s);
+const img = k => IMG[k] || '';
+
+$('#catGrid').innerHTML = CATS.map(c=>`
+  <a class="cat rv" href="${c.k==='OEM'?'#/oem':'#/products'}">
+    <span class="go">→</span>
+    <div class="ph"><img class="${/^(FW|D100)/.test(c.img)?'cutout':''}" src="${img(c.img)}" alt="${c.t}"></div>
+    <div class="tx"><h3>${c.t}</h3><p>${c.d}</p></div>
+  </a>`).join('');
+
+const feat = ['G20','M8','D70','D60','H1','M12-1','Matrix 3','FW300'];
+$('#featuredGrid').innerHTML = feat.map(n=>{
+  const p = PRODUCTS.find(x=>x.n===n) || PRODUCTS[0];
+  return `<div class="prod rv" data-i="${PRODUCTS.indexOf(p)}">
+    <div class="ph"><img class="${/^(FW|D100)/.test(p.img)?'cutout':''}" src="${img(p.img)}" alt="${p.n} ${p.cat}"></div>
+    <div class="tx"><div class="tag">${p.cat}</div><h4>${p.n}</h4><div class="meta">${p.kw}</div></div>
+  </div>`;
+}).join('');
+
+// filters
+const cats = ['All', ...Array.from(new Set(PRODUCTS.map(p=>p.cat)))];
+$('#filters').innerHTML = cats.map((c,i)=>`<button class="${i===0?'on':''}" data-c="${c}">${c}${i?` (${PRODUCTS.filter(p=>p.cat===c).length})`:''}</button>`).join('');
+
+function renderGrid(cat){
+  const list = cat==='All'? PRODUCTS : PRODUCTS.filter(p=>p.cat===cat);
+  $('#allGrid').innerHTML = list.map(p=>`
+    <div class="prod" data-i="${PRODUCTS.indexOf(p)}">
+      <div class="ph"><img class="${/^(FW|D100)/.test(p.img)?'cutout':''}" src="${img(p.img)}" alt="${p.n} ${p.cat}"></div>
+      <div class="tx"><div class="tag">${p.cat}</div><h4>${p.n}</h4><div class="meta">${p.kw}</div></div>
+    </div>`).join('');
+}
+renderGrid('All');
+$('#filters').addEventListener('click', e=>{
+  const b = e.target.closest('button'); if(!b) return;
+  $('#filters').querySelectorAll('button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on'); renderGrid(b.dataset.c);
+});
+
+// modal
+const modal = $('#modal'), mbox = $('#modalBox');
+document.addEventListener('click', e=>{
+  const card = e.target.closest('.prod');
+  if(card){ openModal(+card.dataset.i); }
+  if(e.target===modal || e.target.classList.contains('close')){ modal.classList.remove('on'); document.body.style.overflow=''; }
+});
+function openModal(i){
+  const p = PRODUCTS[i]; if(!p) return;
+  mbox.innerHTML = `
+    <button class="close" aria-label="close">✕</button>
+    <div class="mp"><img src="${img(p.img)}" alt="${p.n}"></div>
+    <div class="mt">
+      <div class="tag" style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#6f9bd6;font-weight:700">${p.cat}</div>
+      <h3>${p.n}</h3>
+      <p class="muted" style="font-size:13.5px">${p.note}</p>
+      <div class="specs">
+        <div><span>Beam</span><span>${p.beam}</span></div>
+        <div><span>Power</span><span>${p.pwr}</span></div>
+        <div><span>Luminous flux</span><span>${p.flux}</span></div>
+        <div><span>Voltage</span><span>DC 9–16 V</span></div>
+        <div><span>Beam direction</span><span>LHD / RHD</span></div>
+        <div><span>MOQ</span><span>50 pcs</span></div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn primary" href="#/contact" onclick="(document.getElementById('modal').classList.remove('on'),document.body.style.overflow='')">Ask for datasheet</a>
+        <a class="btn ghost" href="mailto:sales@biled.cn?subject=Enquiry: ${p.n}">Email us</a>
+      </div>
+      <p class="note" style="margin-top:16px">Typical values — request the model datasheet for exact photometric data.</p>
+    </div>`;
+  modal.classList.add('on');
+  document.body.style.overflow='hidden';
+}
+
+// faq
+$('#faqHome').innerHTML = FAQ.map(([q,a])=>`<div class="q"><button>${q}<i>+</i></button><div class="a"><p>${a}</p></div></div>`).join('');
+document.addEventListener('click', e=>{
+  const b = e.target.closest('.q button');
+  if(b){ b.parentElement.classList.toggle('open'); }
+});
+
+// router
+const views = [...document.querySelectorAll('.view')];
+function route(){
+  const h = (location.hash.replace('#/','') || 'home').split('?')[0];
+  const name = views.some(v=>v.dataset.view===h) ? h : 'home';
+  views.forEach(v=>v.classList.toggle('on', v.dataset.view===name));
+  document.querySelectorAll('#menu a').forEach(a=>a.classList.toggle('active', a.dataset.nav===name));
+  window.scrollTo({top:0,behavior:'instant'});
+  reveal();
+  setMenu(false);
+}
+window.addEventListener('hashchange', route);
+
+// header + burger
+const hdr = $('#hdr');
+window.addEventListener('scroll', ()=> hdr.classList.toggle('scrolled', window.scrollY>10));
+function setMenu(open){
+  $('#menu').classList.toggle('open', open);
+  const bd = $('#navBackdrop');
+  if(bd) bd.classList.toggle('on', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+$('#burger').addEventListener('click', ()=> setMenu(!$('#menu').classList.contains('open')));
+const _bd = document.getElementById('navBackdrop');
+if(_bd) _bd.addEventListener('click', ()=> setMenu(false));
+window.addEventListener('resize', ()=>{ if(window.innerWidth>1080) setMenu(false); });
+
+// reveal
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.12});
+function reveal(){ document.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el)); }
+
+// form
+// form posts to FormSubmit (see action attribute)
+// theme toggle
+(function(){
+  const root=document.documentElement, btn=document.getElementById('themeBtn');
+  if(!btn) return;
+  function current(){
+    if(root.classList.contains('theme-light')) return 'light';
+    if(root.classList.contains('theme-dark')) return 'dark';
+    return null;
+  }
+  function apply(mode){
+    root.classList.remove('theme-light','theme-dark');
+    if(mode){root.classList.add('theme-'+mode);localStorage.setItem('biled-theme',mode);}
+    else{localStorage.removeItem('biled-theme');}
+    btn.textContent = mode==='light' ? '🌙' : (mode==='dark' ? '☀️' : '◐');
+  }
+  apply(localStorage.getItem('biled-theme') || null);
+  btn.addEventListener('click', ()=>{
+    const c=current(); const sysDark=window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const next = c ? (c==='light'?'dark':'light') : (sysDark?'light':'dark');
+    apply(next);
+  });
+})();
+
+document.addEventListener('keydown', e=>{
+  if(e.key==='Escape'){ modal.classList.remove('on'); document.body.style.overflow=''; setMenu(false); }
+});
+$('#yr').textContent = new Date().getFullYear();
+route(); reveal();
+</script>
+</body>
+</html>
